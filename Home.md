@@ -138,5 +138,8 @@ Value: []
 
 If you want to output one alert per card, you can remove the loop.
 
+## What's missing
+It would be nice to have an acknowledge button to silence an alert and that can be accomplished with the HTTP response action via a API call to alertmanager but that action is not free from Microsoft.
+
 Reference: 
 https://adaptivecards.microsoft.com/designer
